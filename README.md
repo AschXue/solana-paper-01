@@ -1,3 +1,13 @@
+[![make.fun · u-bryanphan-solana-1h-bar-paper-8d67937f](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-8d67937f)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f/AschXue/solana-paper-01/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f/AschXue/solana-paper-01/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f)
+[![make.fun · u-bryanphan-solana-1h-bar-paper-fa2d5333](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-fa2d5333)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/AschXue/solana-paper-01/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/AschXue/solana-paper-01/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
+[![make.fun · u-luna-dev-clean-hourly-solana-06360413](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-06360413?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-clean-hourly-solana-06360413)
+[![rank](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413/AschXue/solana-paper-01/rank.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-06360413)
+[![reward](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413/AschXue/solana-paper-01/reward.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-06360413)
+
 # solana-paper-01
 
 [![Python](https://img.shields.io/badge/python-3.13-blue)](https://www.python.org/)
